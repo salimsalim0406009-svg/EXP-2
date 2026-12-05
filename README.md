@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** |R.Kumaravel | **Reg. No.:** |26010407 |
+| **Name:** |MOHAMED SALIM| **Reg. No.:** |26018196 |
 |---|---|---|---|
-| **Date:** |02/12/2026 | **Batch / Section:** |2026-2030 |
+| **Date:** |05/12/2026 | **Batch / Section:** | 260DJ166 |
 
 ---
 
